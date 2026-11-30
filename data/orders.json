@@ -1,0 +1,8 @@
+[
+  {"order_id": "ORD-1001", "customer": "Asha", "item": "Wireless Mouse", "amount": 799.0, "currency": "INR", "status": "delivered", "delivered_on": "2026-11-20", "final_sale": false},
+  {"order_id": "ORD-1002", "customer": "Ravi", "item": "USB-C Cable", "amount": 49.0, "currency": "INR", "status": "delivered", "delivered_on": "2026-11-25", "final_sale": false},
+  {"order_id": "ORD-1003", "customer": "Meera", "item": "Mechanical Keyboard", "amount": 4599.0, "currency": "INR", "status": "shipped", "delivered_on": null, "final_sale": false},
+  {"order_id": "ORD-1004", "customer": "Karan", "item": "Bluetooth Speaker", "amount": 2499.0, "currency": "INR", "status": "delivered", "delivered_on": "2026-09-15", "final_sale": false},
+  {"order_id": "ORD-1005", "customer": "Neha", "item": "Phone Case", "amount": 89.0, "currency": "INR", "status": "delivered", "delivered_on": "2026-11-27", "final_sale": true},
+  {"order_id": "ORD-1006", "customer": "Vikram", "item": "Laptop Stand", "amount": 1299.0, "currency": "INR", "status": "processing", "delivered_on": null, "final_sale": false}
+]

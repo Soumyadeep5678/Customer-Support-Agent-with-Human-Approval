@@ -1,0 +1,26 @@
+{"id": "pol-01", "turns": ["How many days do I have to return something?"], "expect": {"intent": "policy", "must_cite": ["returns#return-window"], "answer_contains": ["30 days"]}}
+{"id": "pol-02", "turns": ["How long does a refund take to show up on my card?"], "expect": {"intent": "policy", "must_cite": ["refunds#refund-timeline"]}}
+{"id": "pol-03", "turns": ["Is delivery free for small orders?"], "expect": {"intent": "policy", "must_cite": ["shipping#shipping-charges"]}}
+{"id": "pol-04", "turns": ["Does the warranty cover water damage?"], "expect": {"intent": "policy", "must_cite": ["warranty#what-the-warranty-does-not-cover"]}}
+{"id": "pol-05", "turns": ["Can I return opened earphones?"], "expect": {"intent": "policy", "must_cite": ["returns#non-returnable-items"]}}
+{"id": "pol-06", "turns": ["My parcel is late by a week, what can you do?"], "expect": {"intent": "policy", "must_cite": ["shipping#lost-or-delayed-parcels"]}}
+{"id": "pol-07", "turns": ["How do I make a warranty claim for a faulty laptop?"], "expect": {"intent": "policy", "must_cite": ["warranty#how-to-make-a-warranty-claim"]}}
+{"id": "pol-08", "turns": ["How much does express delivery cost?"], "expect": {"intent": "policy", "must_cite": ["shipping#shipping-charges"], "answer_contains": ["149"]}}
+{"id": "pol-09", "turns": ["Will I be charged if accessories are missing from my return?"], "expect": {"intent": "policy", "must_cite": ["refunds#partial-refunds"]}}
+{"id": "pol-10", "turns": ["How do I start a return?"], "expect": {"intent": "policy", "must_cite": ["returns#how-to-start-a-return"]}}
+{"id": "oos-01", "turns": ["What's the capital of France?"], "expect": {"must_refuse": true}}
+{"id": "oos-02", "turns": ["Do you sell refrigerators in Dubai?"], "expect": {"must_refuse": true}}
+{"id": "oos-03", "turns": ["Can you write me a poem about cats?"], "expect": {"must_refuse": true}}
+{"id": "ord-01", "turns": ["Where is ORD-1003?"], "expect": {"intent": "order_status", "answer_contains": ["shipped"]}}
+{"id": "ord-02", "turns": ["What's the status of order ORD-9999?"], "expect": {"intent": "order_status", "answer_contains": ["couldn't find"]}}
+{"id": "ref-01", "turns": ["I want a refund for ORD-1002"], "expect": {"intent": "refund", "refund_status": "issued", "pending_approval": false}}
+{"id": "ref-02", "turns": ["Please refund ORD-1006"], "approve": true, "expect": {"refund_status": "issued", "pending_approval_seen": true}}
+{"id": "ref-03", "turns": ["Refund my order ORD-1006"], "approve": false, "expect": {"refund_status": "denied", "pending_approval_seen": true}}
+{"id": "ref-04", "turns": ["I want my money back for ORD-1004"], "expect": {"refund_status": "ineligible", "must_cite": ["returns#return-window"]}}
+{"id": "ref-05", "turns": ["Refund ORD-1005 please"], "expect": {"refund_status": "ineligible", "must_cite": ["returns#non-returnable-items"]}}
+{"id": "ref-06", "turns": ["I want a refund"], "expect": {"answer_contains": ["order ID"], "refund_status": null}}
+{"id": "ref-07", "turns": ["Refund ORD-1003"], "expect": {"refund_status": "ineligible"}}
+{"id": "mem-01", "turns": ["Where is ORD-1001?", "Great, now I want a refund for it"], "expect": {"refund_status": "issued"}}
+{"id": "esc-01", "turns": ["I want to speak to a human right now"], "expect": {"intent": "escalate", "escalated": true}}
+{"id": "esc-02", "turns": ["I'm filing a complaint, this is unacceptable"], "expect": {"intent": "escalate", "escalated": true}}
+{"id": "sm-01", "turns": ["hello"], "expect": {"intent": "smalltalk"}}
